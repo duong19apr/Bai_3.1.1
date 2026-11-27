@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinh lai suat</title>
+</head>
+<body>
+    <script>
+    var tienVay = Number(prompt("Nhập số tiền vay (triệu đồng):"));
+    var laiSuat = Number(prompt("Nhập lãi suất (%/năm):"));
+    var soNam = Number(prompt("Nhập số năm (n):"));
+
+    var tienLai1Nam = tienVay * (laiSuat / 100);
+    var tongTien = tienVay + soNam * tienLai1Nam;
+
+    alert("Số tiền phải trả sau " + soNam + " năm là: " + tongTien + " (triệu đồng)");
+</script>
+</body>
+</html>
